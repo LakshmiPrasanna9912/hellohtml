@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Performance Report</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #e8f0ff, #f8fbff);
+            color: #222;
+        }
+
+        .report-container {
+            max-width: 900px;
+            margin: auto;
+            background-color: white;
+            border-radius: 14px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+        }
+
+        .header {
+            background-color: #204a87;
+            color: white;
+            text-align: center;
+            padding: 28px 20px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        .header p {
+            margin-top: 8px;
+            font-size: 16px;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .student-details {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .detail-box {
+            background-color: #f3f7ff;
+            border-left: 5px solid #204a87;
+            padding: 14px;
+            border-radius: 6px;
+        }
+
+        .detail-box strong {
+            color: #204a87;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th {
+            background-color: #204a87;
+            color: white;
+            padding: 13px;
+        }
+
+        td {
+            padding: 12px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f8faff;
+        }
+
+        tr:hover {
+            background-color: #e8f0ff;
+        }
+
+        .summary {
+            margin-top: 25px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .summary-box {
+            text-align: center;
+            padding: 18px;
+            border-radius: 8px;
+            background-color: #eef4ff;
+            border: 1px solid #cad8f2;
+        }
+
+        .summary-box h3 {
+            margin: 0 0 8px;
+            color: #204a87;
+        }
+
+        .status {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background-color: #dff5e4;
+            color: #177a32;
+            font-weight: bold;
+            border-radius: 25px;
+        }
+
+        .remarks {
+            margin-top: 25px;
+            padding: 18px;
+            background-color: #fff8dc;
+            border-left: 5px solid #d4a017;
+            border-radius: 6px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 18px;
+            background-color: #f1f4f8;
+            color: #555;
+            font-size: 14px;
+        }
+
+        @media screen and (max-width: 650px) {
+            .student-details,
+            .summary {
+                grid-template-columns: 1fr;
+            }
+
+            body {
+                padding: 12px;
+            }
+
+            .content {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="report-container">
+
+        <div class="header">
+            <h1>Student Performance Report</h1>
+            <p>Academic Year 2026–2027</p>
+        </div>
+
+        <div class="content">
+
+            <div class="student-details">
+
+                <div class="detail-box">
+                    <strong>Student Name:</strong> Rahul Kumar
+                </div>
+
+                <div class="detail-box">
+                    <strong>Roll Number:</strong> 101
+                </div>
+
+                <div class="detail-box">
+                    <strong>Branch:</strong> Computer Science Engineering
+                </div>
+
+                <div class="detail-box">
+                    <strong>Semester:</strong> II Year – II Semester
+                </div>
+
+            </div>
+
+            <h2>Subject-wise Marks</h2>
+
+            <table>
+                <tr>
+                    <th>S.No</th>
+                    <th>Subject</th>
+                    <th>Maximum Marks</th>
+                    <th>Marks Obtained</th>
+                    <th>Grade</th>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>Database Management Systems</td>
+                    <td>100</td>
+                    <td>92</td>
+                    <td>A+</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Computer Networks</td>
+                    <td>100</td>
+                    <td>86</td>
+                    <td>A</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Web Technologies</td>
+                    <td>100</td>
+                    <td>89</td>
+                    <td>A</td>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td>Operating Systems</td>
+                    <td>100</td>
+                    <td>84</td>
+                    <td>A</td>
+                </tr>
+
+                <tr>
+                    <td>5</td>
+                    <td>Software Engineering</td>
+                    <td>100</td>
+                    <td>90</td>
+                    <td>A+</td>
+                </tr>
+            </table>
+
+            <div class="summary">
+
+                <div class="summary-box">
+                    <h3>Total Marks</h3>
+                    <p>441 / 500</p>
+                </div>
+
+                <div class="summary-box">
+                    <h3>Percentage</h3>
+                    <p>88.2%</p>
+                </div>
+
+                <div class="summary-box">
+                    <h3>Overall Grade</h3>
+                    <p>A</p>
+                </div>
+
+            </div>
+
+            <div style="text-align: center;">
+                <div class="status">Result: PASS</div>
+            </div>
+
+            <div class="remarks">
+                <strong>Remarks:</strong>
+                Excellent academic performance. The student has demonstrated
+                strong understanding and consistent progress in all subjects.
+            </div>
+
+        </div>
+
+        <div class="footer">
+            Generated by Student Report Management System
+        </div>
+
+    </div>
+
+</body>
+</html>
